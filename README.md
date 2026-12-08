@@ -26,4 +26,4 @@ Escape from Orion is een fullstack webapplicatie gebouwd als schoolproject bij Z
 
 ## Auteur
 Mohamed El Majaiti – Junior Software Developer  
-[Portfolio](https://moo107.github.io/Portfolio-/) | [LinkedIn](https://www.linkedin.com/in/moo-undefined-b667a8392/)
+
