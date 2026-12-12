@@ -3,7 +3,7 @@
 A browser-based escape room game. Register your crew, share a 10-minute countdown and solve puzzles to escape the exploding spaceship **ECLIPS‑7** before time runs out.
 
 ## Features
-- Player registration and login with hashed passwords (`password_hash`)
+- Player registration and login with hashed passwords 
 - Teams and users stored in MySQL
 - Shared 10-minute countdown that redirects to a game-over page when time runs out
 - Puzzles loaded from the database (not hardcoded), with hints
